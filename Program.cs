@@ -3,7 +3,6 @@ using System.Numerics;
 using System.Text;
 using Fibonacci;
 
-// Console.WriteLine("1 - часові заміри послідовного алгоритму n-го члена");
 class Program
 {
     private static void Main()
