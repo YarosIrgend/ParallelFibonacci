@@ -67,4 +67,26 @@ public static class FibonacciMatrixMult
         var m = Power(n / 2);
         return Multiply(Multiply(m, m), BaseMatrix);
     }
+
+    public static BigInteger[] GetSequence(int n)
+    {
+        var sequence = new BigInteger[n];
+
+        if (n <= 0)
+            return sequence;
+
+        sequence[0] = BigInteger.One;
+
+        if (n == 1)
+            return sequence;
+
+        sequence[1] = BigInteger.One;
+
+        for (var i = 3; i <= n; i++)
+        {
+            sequence[i - 1] = Fibonacci(i);
+        }
+
+        return sequence;
+    }
 }
